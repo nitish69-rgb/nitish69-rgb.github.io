@@ -1,0 +1,15 @@
+# Nitu's GitHub Website
+
+Welcome to my personal GitHub Pages website!  
+This site is built using simple HTML and CSS and hosted for free via GitHub Pages.
+
+## 🚀 What's inside?
+- `index.html` - The main page
+- `style.css` - Styling for the website
+- `README.md` - This file!
+
+## 📡 Live Preview
+Visit my website: [https://your-username.github.io](https://your-username.github.io)
+
+## 💡 About Me
+I'm Nitu, an MBA student with a passion for tech, creativity, and continuous learning.
